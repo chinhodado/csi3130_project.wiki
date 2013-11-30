@@ -1,0 +1,17 @@
+- Get the PostgreSQL 8.1.4 source file [here](http://ftp.postgresql.org/pub/source/v8.1.4/postgresql-8.1.4.tar.gz)
+- Extract it
+- Copy these modified files from the repo into the respective folder:
+
+>     cp createplan.h postgresql-8.1.4/src/backend/optimizer/plan
+>     cp execnodes.h postgresql-8.1.4/src/include/nodes
+>     cp nodeHashjoin.c postgresql-8.1.4/src/backend/executor
+>     cp nodeHash.c postgresql-8.1.4/src/backend/executor
+
+- Configure. Note that you need to disable a compiler optimization.
+
+>     ./configure --prefix=/home/chin/Desktop/postgresql-8.1.4/pgs --enable-debug -enable-depend CC="gcc -fno-aggressive-loop-optimizations"
+
+- Install
+
+>     make
+>     make install
