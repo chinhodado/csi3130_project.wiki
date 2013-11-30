@@ -1,5 +1,7 @@
 Get the PostgreSQL 8.1.4 source file [here](http://ftp.postgresql.org/pub/source/v8.1.4/postgresql-8.1.4.tar.gz)
+
 Extract it
+
 Copy these modified files from the repo into the respective folder:
 
 
