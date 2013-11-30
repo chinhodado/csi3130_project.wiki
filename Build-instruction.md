@@ -16,3 +16,15 @@ Install
 
      make
      make install
+
+Initialize the database
+
+    cd postgresql-8.1.4/pgs/bin
+    ./initdb -D ../data
+
+Modify the `postgresql.conf` file in the pgs/data folder, disable other join methods other than hashjoin
+
+    #enable_mergejoin = off
+    #enable_nestloop = off
+
+
