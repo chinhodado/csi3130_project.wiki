@@ -32,6 +32,17 @@ Modify the `postgresql.conf` file in the pgs/data folder, disable other join met
 Start the server
 
     ./postmaster -D ../data
+
+### Useful stuffs
+
+Stop the server
+
+    ./pg_ctl stop -mimmediate -D ../data
+
+Cleanup
+
+    make clean
+    rm -rf pgs
     
 
 
