@@ -27,4 +27,9 @@ Modify the `postgresql.conf` file in the pgs/data folder, disable other join met
     #enable_mergejoin = off
     #enable_nestloop = off
 
+Start the server
+
+    ./postmaster -D ../data
+    
+
 
