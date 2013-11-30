@@ -2,7 +2,7 @@ Get the PostgreSQL 8.1.4 source file [here](http://ftp.postgresql.org/pub/source
 
 Extract it
 
-Copy these modified files from the repo into the respective folder:
+Copy these modified files from this repo into the respective source folder:
 
 
     cp createplan.h postgresql-8.1.4/src/backend/optimizer/plan
