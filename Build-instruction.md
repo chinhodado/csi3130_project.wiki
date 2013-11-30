@@ -35,6 +35,11 @@ Start the server
     cd postgresql-8.1.4/pgs/bin
     ./postmaster -D ../data
 
+On another terminal, start the client
+
+    cd postgresql-8.1.4/pgs/bin
+    ./psql postgres -p 5432
+
 ### Useful stuffs
 
 Stop the server
