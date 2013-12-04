@@ -10,6 +10,11 @@ Copy these modified files from this repo into the respective source folder:
     cp nodeHashjoin.c postgresql-8.1.4/src/backend/executor
     cp nodeHash.c postgresql-8.1.4/src/backend/executor
 
+Before configuring, you may need to get zlib and readline
+
+    sudo apt-get install zlib1g-dev
+    sudo apt-get install libreadline6-dev
+
 Configure. Here postgres will be installed into the `pgs` folder. Note that you need to disable a compiler optimization, otherwise you won't be able to initdb later.
 
     cd postgresql-8.1.4
