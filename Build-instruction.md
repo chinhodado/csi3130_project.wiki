@@ -5,7 +5,7 @@ Extract it
 Copy these modified files from this repo into the respective source folder:
 
 
-    cp createplan.h postgresql-8.1.4/src/backend/optimizer/plan
+    cp createplan.c postgresql-8.1.4/src/backend/optimizer/plan
     cp execnodes.h postgresql-8.1.4/src/include/nodes
     cp nodeHashjoin.c postgresql-8.1.4/src/backend/executor
     cp nodeHash.c postgresql-8.1.4/src/backend/executor
